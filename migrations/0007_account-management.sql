@@ -1,0 +1,1 @@
+ALTER TABLE "ledger_account" ADD COLUMN "archived" boolean DEFAULT false NOT NULL;

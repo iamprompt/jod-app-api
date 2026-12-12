@@ -1,0 +1,2 @@
+ALTER TABLE "ledger_account" ADD COLUMN "billing_cycle" jsonb;--> statement-breakpoint
+ALTER TABLE "ledger_account" ADD CONSTRAINT "ledger_account_card_billing_cycle" CHECK ("ledger_account"."billing_cycle" IS NULL OR "ledger_account"."kind" = 'credit_card');

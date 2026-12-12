@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797086886338,
+      "tag": "0000_initial_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797087026972,
+      "tag": "0001_scaffold-auth-defaults-and-tombstones",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797088351747,
+      "tag": "0002_ledger-change-feed",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797089575847,
+      "tag": "0003_quick-add-expense-category",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797090046744,
+      "tag": "0004_transaction-types-and-accounts",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797092219588,
+      "tag": "0005_transaction-benefits",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797093959203,
+      "tag": "0006_personal-campaigns",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797094911235,
+      "tag": "0007_account-management",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797095216648,
+      "tag": "0008_credit-card-billing",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797096296096,
+      "tag": "0009_account-currencies",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797096699242,
+      "tag": "0010_account-balances-and-exchanges",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797097943460,
+      "tag": "0011_pending-foreign-card-charges",
+      "breakpoints": true
+    }
+  ]
+}
